@@ -1,16 +1,16 @@
-# 🎶 Dancing Lights using Arduino
+# 🎶 Dancing Lights using ESP32
 
 This project creates a **dancing light effect** using multiple LEDs that turn ON and OFF in sequence, giving the appearance of lights moving or dancing.
 
 ## 🔧 Components Used
-- Arduino Uno  
+- ESP32 
 - 6 LEDs (you can use more or fewer)  
 - 220Ω resistors  
 - Jumper wires  
 - Breadboard  
 
 ## ⚙️ Working Principle
-The LEDs are connected to different Arduino pins.  
+The LEDs are connected to different ESP32 pins.  
 By turning them ON and OFF in a timed pattern, it creates the illusion of **moving or dancing lights**.  
 This concept is often used in **decoration, music sync lights, and signal displays**.
 
